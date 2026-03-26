@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**f0xqw3rt2/f0xqw3rt2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- terminal style profile -->
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```txt
+> whoami
+f0xqw3rt2
+
+> focus
+systems · security · automation
+
+> stack
+linux / infra / logs / debugging
+python / bash / php
+apis / databases / event systems
+
+> private project: guardian
+built for situations where failure is not an option
+
+> notes
+logs don't lie
+systems do
+
+> mindset
+break it. understand it. fix it.
